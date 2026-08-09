@@ -1,3 +1,5 @@
+
+
 # ubuntu-ss
 在Ubuntu上搭建自己的梯子S(hadow)s(ocks)
 
@@ -5,7 +7,7 @@
 
 ## 附加使用配置文件启动shadowsocks
 
-如果使用配置文件启动shadowsocks，ss.sh里面的最后一步就删掉不要执行。首先，创建配置文件
+如果使用配置文件启动shadowsocks，ss.sh里面的最后一步启动命令注释掉或删掉即可（ss.sh 前部分的依赖与安装命令仍需执行）。首先，创建配置文件
 
     vi /etc/shadowsocks.json
 
